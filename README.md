@@ -3,7 +3,7 @@
   <a href="#english"><img src="https://img.shields.io/badge/Version-English-blue?style=for-the-badge" alt="EN" /></a>
 </div>
 
-<h2 align="left" id="english">Hello! My name is Wuzuy and I'm a Backend Developer</h2>
+<h2 align="left" id="english">Hello! My name is Lucas and I'm a Backend Developer</h2>
 
 <div align="left">
   <p>🚀 <b>Proactive</b> and <b>organized</b>, focused on system architecture and scalability.</p>
@@ -20,7 +20,7 @@
 
 ---
 
-<h2 align="left" id="portugues">Olá! Meu nome é Wuzuy e eu sou um Desenvolvedor Backend.</h2>
+<h2 align="left" id="portugues">Olá! Meu nome é Lucas e eu sou um Desenvolvedor Backend.</h2>
 
 <div align="left">
   <p>🚀 <b>Proativo</b> e <b>organizado</b>, focado em arquitetura de sistemas e escalabilidade.</p>
